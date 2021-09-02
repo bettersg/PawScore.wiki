@@ -1,4 +1,10 @@
-Welcome to the PawScore wiki!
+Go to Trello Dev Board to look for available tasks.
+
+https://trello.com/b/uoLOQi6T
+
+1. Once tasks is selected, tag your name and put it under "In Progress".
+2. Once task is ready to merge, move task to "Pending Review"
+3. Once it is merged you can move it to done.
 
 # 1. Clone the repository
 `git clone https://github.com/bettersg/PawScore.git`
